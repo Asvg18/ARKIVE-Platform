@@ -13,6 +13,7 @@ docs/*
 !docs/ARKIVE-skill-matching-algorithm.md
 !docs/ARKIVE-Team-Guide.pdf
 !docs/SETUP.pdf
+!docs/screenshots/
 
 # secrets — never commit real .env files, only .env.example
 #

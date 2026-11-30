@@ -53,6 +53,31 @@ moment.
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/candidate-profile.png" alt="Candidate Profile" /></td>
+    <td width="50%"><img src="docs/screenshots/dashboard.png" alt="HR Dashboard" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Candidate Profile</b><br /><sub>AI recommendation, evidence and every interviewer's score in one place</sub></td>
+    <td align="center"><b>HR Dashboard</b><br /><sub>What is waiting on HR and every open job at a glance</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/create-job.png" alt="Create Job Opening wizard" /></td>
+    <td width="50%"><img src="docs/screenshots/applicant.png" alt="Applicant portal" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Create Job Opening</b><br /><sub>Six guided steps from job title to published posting</sub></td>
+    <td align="center"><b>Applicant Portal</b><br /><sub>Applicants track every stage of their application</sub></td>
+  </tr>
+</table>
+
+<sub>All people shown are fictional demo accounts.</sub>
+
+---
+
 ## Key Features
 
 ### Three portals, one system

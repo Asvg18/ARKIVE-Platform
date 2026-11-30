@@ -27,3 +27,7 @@ Caddyfile text eol=lf
 # workspace (Word templates, rendered pages, scripts) that no part of the
 # app uses; it stays in Git until its owner decides where it belongs.
 w/ export-ignore
+
+# Also left out of the public showcase copy: SETUP.pdf links to this
+# private repository, which visitors of the public one cannot open.
+docs/SETUP.pdf export-ignore

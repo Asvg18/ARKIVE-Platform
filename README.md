@@ -27,7 +27,7 @@ Manuel S. Enverga University Foundation, Lucena City
 
 ARKIVE is an AI-assisted recruitment and decision-support system built for the
 Human Resources Department of MSEUF. It takes an applicant from a public job
-posting through résumé screening, an AI skill match, examinations, a chain of
+posting through resumescreening, an AI skill match, examinations, a chain of
 interviews and a final hiring decision, and records the evidence behind every
 step.
 
@@ -40,8 +40,8 @@ moment.
 **What makes it different from a keyword filter:**
 
 - **Evidence, not just a number.** Every requirement gets a verdict (met,
-  partly met, not met) that quotes the exact résumé line it rests on. A verdict
-  whose quote cannot be found in the résumé earns no credit.
+  partly met, not met) that quotes the exact resumeline it rests on. A verdict
+  whose quote cannot be found in the resumeearns no credit.
 - **Two independent looks.** Half of the match score is plain arithmetic
   (BM25 keywords plus semantic similarity), the other half is the agents'
   verdicts. The model never writes a number and never sees the arithmetic half.
@@ -85,7 +85,7 @@ moment.
 | Applicant | HR Administrator | Evaluator |
 |---|---|---|
 | Browse and search the public job board | Create job openings with an AI-drafted description | See only the interviews assigned to them |
-| Apply and upload a résumé (PDF) | Design each job's hiring workflow | Read the candidate's full profile |
+| Apply and upload a resume (PDF) | Design each job's hiring workflow | Read the candidate's full profile |
 | Review the AI-extracted profile before submitting | Run the candidate pipeline | Submit a scored evaluation |
 | Answer pre-screening questions | Schedule exams and interviews, enter results | Request a different schedule |
 | Pick exam and interview times | Compare finalists and make the decision | |
@@ -96,13 +96,13 @@ every schedule, result and decision.
 
 ---
 
-### AI résumé and job description reading
+### AI resume and job description reading
 
 Applicants upload a PDF and an agent fills in their name, contact details,
 education, work history and skills, which they review and correct before
 submitting. HR does the same with job descriptions: upload the PDF, and the
 Job Opening Builder drafts the department, description, qualifications and
-requirements for HR to edit and approve. A scanned résumé with no text layer
+requirements for HR to edit and approve. A scanned resume with no text layer
 is transcribed from its page images by the model.
 
 ---
@@ -110,7 +110,7 @@ is transcribed from its page images by the model.
 ### Hybrid RAG skill matching
 
 The core of ARKIVE. Each requirement of the job is matched against the
-applicant's résumé in two independent ways, then blended:
+applicant's resume in two independent ways, then blended:
 
 ```text
 match = 0.5 × arithmetic  +  0.5 × requirement coverage
@@ -125,7 +125,7 @@ check that the compiled graph matches it edge for edge:
 
 ```mermaid
 flowchart LR
-    A([Résumé + job]) --> I[Ingestion]
+    A([Resume + job]) --> I[Ingestion]
     I --> V{Validation}
     V -- nothing usable --> R([Rejected])
     V -- usable --> C[Compliance<br/><i>removes identity details</i>]
